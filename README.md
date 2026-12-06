@@ -1,2 +1,19 @@
-# My-Intro-2026-Late-HTML-Port
-here we go :)
+# My Intro 2026 Late - HTML port
+
+This is just a port i made lol
+
+### Credits (Sources i used)
+
+Intro Music made by cookies policy
+
+here
+
+https://freesound.org/people/cookies+policy/sounds/572555/
+
+All assets are made by me under license CC0 1.0
+
+except the font made by GGbot
+
+you can find here:
+
+https://ggbot.itch.io/ggbotnet-fonts-cc0
